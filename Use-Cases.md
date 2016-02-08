@@ -3,38 +3,58 @@
 - US 01.01.01
   As an owner, I want to add a thing in my things, each denoted with a clear, suitable description.
 
+Use the toggle to enter "lend" mode if not already selected. Click the "add" button. Enter the appropriate tags, eg: "ice" for an ice machine, or "popcorn" for a popcorn maker. Provide a brief description of the item. Upload a photo. Submit.
+
 - US 01.02.01
   As an owner, I want to view a list of all my things, and their descriptions and statuses.
+
+Use the toggle to enter "lend" mode if not already selected. The list of items currently being available for lending will be available. List is sorted by most recent notification or change made to a thing. Choose a filter to show a subset of things based on current thing status.
 
 - US 01.03.01
   As an owner, I want to view one of my things, its description and status.
 
+Use the toggle to enter "lend" mode if not already selected. The list of items currently being available for lending will be available. List is sorted by most recent notification or change made to a thing. Choose a filter to show a subset of things based on current thing status. Tap on on of the things to view detailed information about its description and status.
+
 - US 01.04.01
   As an owner, I want to edit a thing in my things.
 
+
+Use the toggle to enter "lend" mode if not already selected. The list of items currently being available for lending will be available. List is sorted by most recent notification or change made to a thing. Choose a filter to show a subset of things based on current thing status. Tap on on of the things to view detailed information about its description and status. Tap on the edit icon to change the tags, description, or photo of the thing.
+
 - US 01.05.01
   As an owner, I want to delete a thing in my things.
+
+Use the toggle to enter "lend" mode if not already selected. The list of items currently being available for lending will be available. List is sorted by most recent notification or change made to a thing. Choose a filter to show a subset of things based on current thing status. Tap on on of the things to view detailed information about its description and status. Tap on the delete icon. Confirm that you wish to delete your thing.
 
 # Status
 
 - US 02.01.01
   As an owner or borrower, I want a thing to have a status of one of: available, bidded, or borrowed.
 
+Use the toggle to enter "lend" mode if not already selected. The list of items currently being available for lending will be available. List is sorted by most recent notification or change made to a thing. Choose a filter to show a subset of things based on current thing status. 
+
 # User profile
 
 - US 03.01.01
   As a user, I want a profile with a unique username and my contact information.
 
+On first use of the app, you will be asked to choose a unique username. This cannot be changed. Additionally, on the first use of the app, you will be asked to provide contact information. This can be changed by tapping the settings icon. You will see you current contact information in editable text fields. You may update this information and click the save button to commit the changes.
+
 - US 03.02.01
   As a user, I want to edit the contact information in my profile.
 
+Tap the settings icon. You will see you current contact information in editable text fields. You may update this information and click the save button to commit the changes.
+
 - US 03.03.01
   As a user, I want to, when a username is presented for a thing, retrieve and show its contact information.
+
+Whenever a username is shown for an thing associated with a user (a lender renting to a renter, or renter renting from a lender) tapping on that username will provide that user's contact information. If a thing is not yet associated to a user (not yet rented or lended) then a limited subset of information will be shown (estimated distance)
 
 # Searching
 
 - US 04.01.01
   As a borrower, I want to specify a set of keywords, and search for all things not currently borrowed whose description contains all the keywords.
+
 
 - US 04.02.01
   As a borrower, I want search results to show each thing not currently borrowed with its description, owner username, and status.
