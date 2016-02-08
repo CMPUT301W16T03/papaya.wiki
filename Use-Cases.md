@@ -55,23 +55,35 @@ Whenever a username is shown for an thing associated with a user (a lender renti
 - US 04.01.01
   As a borrower, I want to specify a set of keywords, and search for all things not currently borrowed whose description contains all the keywords.
 
+Use the toggle to enter "rent" mode if not already selected. Tap the search icon. Enter in keywords, and submit the search. Results will be a list of things available to be rented, prioritized by exact keyword-tag matches, followed by matches within the description. ((( todo: by positive historical reviews, and update recentness ))) 
+
 
 - US 04.02.01
   As a borrower, I want search results to show each thing not currently borrowed with its description, owner username, and status.
+
+Use the toggle to enter "rent" mode if not already selected. Tap the search icon. Enter in keywords, and submit the search. Results will be a list of things available to be rented, prioritized by exact keyword-tag matches, followed by matches within the description. ((( todo: by positive historical reviews, and update recentness ))) 
 
 # Bidding
 
 - US 05.01.01
   As a borrower, I want to bid for an available thing, with a monetary rate (in dollars per hour).
 
+Use the toggle to enter "rent" mode if not already selected. Tap the search icon. Enter in keywords, and submit the search. Results will be a list of things available to be rented, prioritized by exact keyword-tag matches, followed by matches within the description. Select a particular thing and enter your proposed bid. In the next 24 hours you will be notified if you won the right to rent the item, or if there was a higher bidder.
+
 - US 05.02.01
   As a borrower, I want to view a list of things I have bidded on that are pending, each thing with its description, owner username, and my bid.
+
+Use the toggle to enter "rent" mode if not already selected. You will be shown a list of current bids with the relevant description, owner username, and current bid.
 
 - US 05.03.01
   As an owner, I want to be notified of a bid.
 
+If a bid is entered for an item you are lending, you will be notified. 
+
 - US 05.04.01
   As an owner, I want to view a list of my things with bids.
+
+
 
 - US 05.05.01
   As an owner, I want to view the bids on one of my things.
