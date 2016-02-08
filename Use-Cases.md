@@ -8,18 +8,17 @@ Use the toggle to enter "lend" mode if not already selected. Click the "add" but
 - US 01.02.01
   As an owner, I want to view a list of all my things, and their descriptions and statuses.
 
-Use the toggle to enter "lend" mode if not already selected. The list of items currently being available for lending will be available. List is sorted by most recent notification or change made to a thing. Choose a filter to show a subset of things based on current thing status.
+Use the toggle to enter "lend" mode if not already selected. The list of items currently being available for lending will be available. List is sorted by most recent notification or change made to a thing. Choose a filter to show a subset of things based on current thing status. By default, things which have had recent associated notification will be displayed first.
 
 - US 01.03.01
   As an owner, I want to view one of my things, its description and status.
 
-Use the toggle to enter "lend" mode if not already selected. The list of items currently being available for lending will be available. List is sorted by most recent notification or change made to a thing. Choose a filter to show a subset of things based on current thing status. Tap on on of the things to view detailed information about its description and status.
+Use the toggle to enter "lend" mode if not already selected. The list of items currently being available for lending will be available. List is sorted by most recent notification or change made to a thing. Choose a filter to show a subset of things based on current thing status. By default, things which have had recent associated notification will be displayed first. Tap on on of the things to view detailed information about its description and status and any current bids.
 
 - US 01.04.01
   As an owner, I want to edit a thing in my things.
 
-
-Use the toggle to enter "lend" mode if not already selected. The list of items currently being available for lending will be available. List is sorted by most recent notification or change made to a thing. Choose a filter to show a subset of things based on current thing status. Tap on on of the things to view detailed information about its description and status. Tap on the edit icon to change the tags, description, or photo of the thing.
+Use the toggle to enter "lend" mode if not already selected. The list of items currently being available for lending will be available. List is sorted by most recent notification or change made to a thing. Choose a filter to show a subset of things based on current thing status. By default, things which have had recent associated notification will be displayed first. Tap on on of the things to view detailed information about its description and status. Tap on the edit icon to change the tags, description, or photo of the thing. If a thing is currently being bided upon, editing this information may cancel all current bids.
 
 - US 01.05.01
   As an owner, I want to delete a thing in my things.
@@ -68,46 +67,61 @@ Use the toggle to enter "rent" mode if not already selected. Tap the search icon
 - US 05.01.01
   As a borrower, I want to bid for an available thing, with a monetary rate (in dollars per hour).
 
-Use the toggle to enter "rent" mode if not already selected. Tap the search icon. Enter in keywords, and submit the search. Results will be a list of things available to be rented, prioritized by exact keyword-tag matches, followed by matches within the description. Select a particular thing and enter your proposed bid. In the next 24 hours you will be notified if you won the right to rent the item, or if there was a higher bidder.
+Use the toggle to enter "rent" mode if not already selected. Tap the search icon. Enter in keywords, and submit the search. Results will be a list of things available to be rented, prioritized by exact keyword-tag matches, followed by matches within the description. Select a particular thing and enter your proposed bid. You will be notified if you won the right to rent the item, or if there was a higher bidder.
 
 - US 05.02.01
   As a borrower, I want to view a list of things I have bidded on that are pending, each thing with its description, owner username, and my bid.
 
-Use the toggle to enter "rent" mode if not already selected. You will be shown a list of current bids with the relevant description, owner username, and current bid.
+Use the toggle to enter "rent" mode if not already selected. You will be shown a list of current bids with the relevant description, owner username, and current bid. Most recent bids will be shown first.
 
 - US 05.03.01
   As an owner, I want to be notified of a bid.
 
-If a bid is entered for an item you are lending, you will be notified. 
+If a bid is entered for an item you are lending, you will be notified. Use the toggle to enter "rent" mode if not already selected. You will be shown a list of current bids with the relevant description, owner username, and current bid. Most recent bids will be shown first.
 
 - US 05.04.01
   As an owner, I want to view a list of my things with bids.
 
-
+Use the toggle to enter "lend" mode if not already selected. The list of items currently being available for lending will be available. List is sorted by most recent notification or change made to a thing. Choose a filter to show a subset of things based on current thing status. By default, things which have had recent associated notification will be displayed first. 
 
 - US 05.05.01
   As an owner, I want to view the bids on one of my things.
 
+Use the toggle to enter "lend" mode if not already selected. The list of items currently being available for lending will be available. List is sorted by most recent notification or change made to a thing. Choose a filter to show a subset of things based on current thing status. By default, things which have had recent associated notification will be displayed first. Tap on on of the things to view detailed information about its description and status and any current bids.
+
 - US 05.06.01
   As an owner, I want to accept a bid on one of my things, setting its status to borrowed. (Any other bids are declined.)
 
+Use the toggle to enter "lend" mode if not already selected. The list of items currently being available for lending will be available. List is sorted by most recent notification or change made to a thing. Choose a filter to show a subset of things based on current thing status. By default, things which have had recent associated notification will be displayed first. Tap on on of the things to view detailed information about its description and status and any current bids. Select a particular bid to confirm them as the winning bidder.
+
 - US 05.07.01
   As an owner, I want to decline a bid on one of my things.
+
+Use the toggle to enter "lend" mode if not already selected. The list of items currently being available for lending will be available. List is sorted by most recent notification or change made to a thing. Choose a filter to show a subset of things based on current thing status. By default, things which have had recent associated notification will be displayed first. Tap on on of the things to view detailed information about its description and status and any current bids. Select a particular bid and swipe left on the list entry to remove them from the bidding pool. This bidder will be notified that they have been declined.
 
 # Borrowing
 
 - US 06.01.01
   As a borrower, I want to view a list of things I am borrowing, each thing with its description and owner username.
 
+Use the toggle to enter "rent" mode if not already selected. You will be shown a list of current bids with the relevant description, owner username, and current bid. Most recent bids will be shown first. Below the current bids, you will see the list of currently rented things, each with a description and owner.
+
 - US 06.02.01
   As an owner, I want to view a list of my things being borrowed, each thing with its description and borrower username.
+
+Use the toggle to enter "lend" mode if not already selected. The list of items currently being available for lending will be available. List is sorted by most recent notification or change made to a thing. Choose a filter to show a subset of things based on current thing status. By default, things which have had recent associated notification will be displayed first. Things currently being rented will be in this list, with each having a description and present borrower username.
+
 
 # Returning
 
 - US 07.01.01
   As an owner, I want to set a borrowed thing to be available when it is returned.
 
+Use the toggle to enter "lend" mode if not already selected. The list of items currently being available for lending will be available. List is sorted by most recent notification or change made to a thing. Choose a filter to show a subset of things based on current thing status. By default, things which have had recent associated notification will be displayed first. Things currently being rented will be in this list, with each having a description and present borrower username. Select a currently rented thing and in the details choose the icon for "got back from renter." Choose if you want to make this thing available for lending again.
+
 # Offline behaviour
 
 - US 08.01.01
   As an owner, I want to define new things while offline, and push the additions once I get connectivity.
+
+Use the toggle to enter "lend" mode if not already selected. Click the "add" button. Enter the appropriate tags, eg: "ice" for an ice machine, or "popcorn" for a popcorn maker. Provide a brief description of the item. Upload a photo. Submit. When connectivity is restored and the app is open, this submission will be sent to the server for renters to view.
