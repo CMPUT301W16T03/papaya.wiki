@@ -55,14 +55,14 @@ Trigger: Owner taps on the "Edit" button from the Item info view.
 Precondition: Owner has an item to edit.  
 Postcondition: An item will be edited and the changes will be propagated through the system.  
 Basic Flow:  
-    1. User opens the app.
-    2. User is presented with a list of his items in the initial view.
-    3. User taps on one of his items.
-    4. The Item info view is presented.
-    5. User taps on the "Edit" button.
-    6. The Edit item view is presented.
-    7. User adjusts the values and taps the save button.
-    8. The Item info view is presented with the new information.
+   1. User opens the app.
+   2. User is presented with a list of his items in the initial view.
+   3. User taps on one of his items.
+   4. The Item info view is presented.
+   5. User taps on the "Edit" button.
+   6. The Edit item view is presented.
+   7. User adjusts the values and taps the save button.
+   8. The Item info view is presented with the new information.
 
 - US 01.05.01
   As an owner, I want to delete a thing in my things.
