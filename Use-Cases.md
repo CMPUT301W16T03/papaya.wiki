@@ -10,11 +10,11 @@ Trigger: Owner taps the "Add" button.
 Precondition: Owner has provided appropriate tags, description and photo.  
 Postcondition: On success, the item is viewable from the list of "My items" for the owner and it is searchable in the Item Search tab.  
 Basic Flow:
-   1. User opens app.
+   1. Owner opens app.
    2. From the starting screen, user clicks the "Add item" toolbar.
-   3. Upon display, the user is presented with three fields to fill in: name, description and photo.
-   4. The user provides values for these fields and taps the "Add" button.
-   5. Upon completion, the user is returned to the starting screen with a new entry in his "My items" list.
+   3. Upon display, the Owner is presented with three fields to fill in: name, description and photo.
+   4. Owner provides values for these fields and taps the "Add" button.
+   5. Upon completion, the owner is returned to the starting screen with a new entry in his/her "My items" list.
 
 
 - US 01.02.01
@@ -27,8 +27,8 @@ Trigger: Upon opening the app.
 Precondition: Owner has downloaded the app and has an account  
 Postcondition: Owner sees a list of his items  
 Basic Flow:  
-   1. User opens app.
-   2. A list of the users items will be displayed upon opening and the user will be able to navigate up and down the list.
+   1. Owner opens app.
+   2. A list of the owner's items will be displayed upon opening and the user will be able to navigate up and down the list.
 
 - US 01.03.01
   As an owner, I want to view one of my things, its description and status.
@@ -40,10 +40,10 @@ Trigger: Owner taps on an item.
 Precondition: There is an item in the owners list.  
 Postcondition: The owner can view the description and status of his/her item.  
 Basic Flow:  
-   1. User opens app.
-   2. User is presented with a list of his items upon opening the app.
-   3. User taps on an item.
-   4. The user is sent to an Item info view with the description and status.
+   1. Owner opens app.
+   2. Owner is presented with a list of his items upon opening the app.
+   3. Owner taps on an item.
+   4. The owner is sent to an Item info view with the description and status.
 
 - US 01.04.01
   As an owner, I want to edit a thing in my things.
@@ -55,13 +55,13 @@ Trigger: Owner taps on the "Edit" button from the Item info view.
 Precondition: Owner has an item to edit.  
 Postcondition: An item will be edited and the changes will be propagated through the system.  
 Basic Flow:  
-   1. User opens the app.
-   2. User is presented with a list of his items in the initial view.
-   3. User taps on one of his items.
+   1. Owner opens the app.
+   2. Owner is presented with a list of his items in the initial view.
+   3. Owner taps on one of his/her items.
    4. The Item info view is presented.
-   5. User taps on the "Edit" button.
+   5. Owner taps on the "Edit" button.
    6. The Edit item view is presented.
-   7. User adjusts the values and taps the save button.
+   7. Owner adjusts the values and taps the save button.
    8. The Item info view is presented with the new information.
 
 - US 01.05.01
@@ -74,11 +74,11 @@ Trigger: Owner taps the "Delete" button from the Item info view.
 Precondition: Owner has an item to delete.  
 Postcondition: An item will be removed from all lists in the system.  
 Basic Flow:  
-   1. User opens the app.
-   2. User is presented with a list of his items in the initial view.
-   3. User taps on one of his items.
+   1. Owner opens the app.
+   2. Owner is presented with a list of his items in the initial view.
+   3. Owner taps on one of his items.
    4. The Item info view is presented.
-   5. User taps on the "Delete" button.
+   5. Owner taps on the "Delete" button.
    6. The My items view is presented and the deleted item is removed.
 
 # Status
@@ -93,8 +93,8 @@ Trigger: Owner opens the app.
 Precondition: Owner has an item.  
 Postcondition: Owner will be able to see the status of his/her item.  
 Basic Flow:  
-   1. User opens the app.
-   2. User is presented with a list of his items in the initial view.
+   1. Owner opens the app.
+   2. Owner is presented with a list of his items in the initial view.
    3. The status of the items is presented in the list view.
 
 # User profile
@@ -129,34 +129,71 @@ Basic Flow:
    2. User is presented with the initial view.
    3. User taps on the "Edit Profile" toolbar button.
    4. The Edit profile view is presented.
-   5. User edits his contact information and taps the "Save" button.
-   6. User's contact information is updated across the system.
+   5. User edits his contact information.
+   6. User taps the "Save" button.
+   7. User's contact information is updated across the system.
 
 - US 03.03.01
   As a user, I want to, when a username is presented for a thing, retrieve and show its contact information.
 
-######################Use Case Name: ViewUserContactInfo
+Use Case Name: ViewUserContactInfo
 Participating Actors: User  
 Goal: View a user's contact information based on an item being viewed.  
-Trigger: User taps on Owner field in the Item info view  
-Precondition: Owner has an item to delete.  
-Postcondition: An item will be removed from all lists in the system.  
+Trigger: User taps on Owner field in the Item info view.  
+Precondition: User is in the Item search/Item info view for a specific item.  
+Postcondition: User is able to view contact information for the owner of an item.  
 Basic Flow:  
    1. User opens the app.
-   2. User is presented with a list of his items in the initial view.
-   3. User taps on one of his items.
-Whenever a username is shown for an thing associated with a user (a lender renting to a renter, or renter renting from a lender) tapping on that username will provide that user's contact information. If a thing is not yet associated to a user (not yet rented or lended) then a limited subset of information will be shown (estimated distance)
+   2. User is presented with a the initial start-up view.
+   3. User taps on the "Search" button.
+   4. The Item search view is shown.
+   5. User enters an a keyword to search.
+   6. User taps the "Search Keyword" button.
+   7. An item (or items) appears in the Item search view.
+   8. User taps on the item.
+   9. The Item info view is displayed.
+   10. The information about the item is displayed (including the owners name).
+   11. User taps on the owners name.
+   12. The User info view is displayed.
+   13. The contact information is displayed in the User info view for the user.
 
 # Searching
 
 - US 04.01.01
   As a borrower, I want to specify a set of keywords, and search for all things not currently borrowed whose description contains all the keywords.
 
-Use the toggle to enter "rent" mode if not already selected. Tap the search icon. Enter in keywords, and submit the search. Results will be a list of things available to be rented, prioritized by exact keyword-tag matches, followed by matches within the description. ((( todo: by positive historical reviews, and update recentness ))) 
-
+Use Case Name: KeywordsSearch
+Participating Actors: Borrower
+Goal: Show all available items that match the set of keywords.
+Trigger: Borrower taps the "Search Keywords" button.
+Precondition: Borrower knows the keywords he wishes to search.
+Postcondition: A list of items matching the set of keywords is displayed.
+Basic Flow:
+   1. Borrower opens the app.
+   2. Borrower is presented with the initial view.
+   3. Borrower taps on the "Search" button.
+   4. The Item search view is displayed.
+   5. Borrower enters his/her desired Keywords.
+   6. Borrower taps the "Search Keywords" button.
+   7. A list of items associated with the specified set of keywords is shown in the Item search view.
 
 - US 04.02.01
   As a borrower, I want search results to show each thing not currently borrowed with its description, owner username, and status.
+
+##########################Use Case Name: SearchResults
+Participating Actors: Borrower
+Goal: Show all available items that match the set of keywords.
+Trigger: Borrower taps the "Search Keywords" button.
+Precondition: Borrower knows the keywords he wishes to search.
+Postcondition: A list of items matching the set of keywords is displayed.
+Basic Flow:
+   1. Borrower opens the app.
+   2. Borrower is presented with the initial view.
+   3. Borrower taps on the "Search" button.
+   4. The Item search view is displayed.
+   5. Borrower enters his/her desired Keywords.
+   6. Borrower taps the "Search Keywords" button.
+   7. A list of items associated with the specified set of keywords is shown in the Item search view.
 
 Use the toggle to enter "rent" mode if not already selected. Tap the search icon. Enter in keywords, and submit the search. Results will be a list of things available to be rented, prioritized by exact keyword-tag matches, followed by matches within the description. ((( todo: by positive historical reviews, and update recentness ))) 
 
@@ -165,31 +202,113 @@ Use the toggle to enter "rent" mode if not already selected. Tap the search icon
 - US 05.01.01
   As a borrower, I want to bid for an available thing, with a monetary rate (in dollars per hour).
 
-Use the toggle to enter "rent" mode if not already selected. Tap the search icon. Enter in keywords, and submit the search. Results will be a list of things available to be rented, prioritized by exact keyword-tag matches, followed by matches within the description. Select a particular thing and enter your proposed bid. You will be notified if you won the right to rent the item, or if there was a higher bidder.
+Use Case Name: Bid
+Participating Actors: Borrower
+Goal: Place a bid in a monetary rate for an available item.
+Trigger: Borrower taps the "Bid" button.
+Precondition: Borrower knows the amount he wants to bid.
+Postcondition: Borrower's bid is placed.
+Basic Flow:
+   1. Borrower opens the app.
+   2. Borrower is presented with the initial view.
+   3. Borrower taps on the "Search" button.
+   4. The Item search view is displayed.
+   5. Borrower enters his/her desired Keywords.
+   6. Borrower taps the "Search Keywords" button.
+   7. A list of items associated with the specified set of keywords is shown in the Item search view.
+   8. Borrower taps on an item in the list.
+   9. The Item info view is displayed.
+   10. Borrower enters a bid at the bottom of the view in the "Amount" text field.
+   11. Borrower taps the bid button.
+   12. The Other items view is displayed showing the My bids tab with the new bid.
+   13. The owner is notified of the new bid.
 
 - US 05.02.01
   As a borrower, I want to view a list of things I have bidded on that are pending, each thing with its description, owner username, and my bid.
 
-Use the toggle to enter "rent" mode if not already selected. You will be shown a list of current bids with the relevant description, owner username, and current bid. Most recent bids will be shown first.
+Use Case Name: ViewBids
+Participating Actors: Borrower
+Goal: Show all of the borrower's pending bids.
+Trigger: Borrower taps the "Other Items" button.
+Precondition: Borrower wishes to see his/her pending bids.
+Postcondition: A list of items the borrower has placed a bid on appears.
+Basic Flow:
+   1. Borrower opens the app.
+   2. Borrower is presented with the initial view.
+   3. Borrower taps on the "Other Items" button.
+   4. The Other items view is displayed.
+   5. Borrower can brows his/her list of pending bid approval items in the Other items view.
 
 - US 05.03.01
   As an owner, I want to be notified of a bid.
 
-If a bid is entered for an item you are lending, you will be notified. Use the toggle to enter "rent" mode if not already selected. You will be shown a list of current bids with the relevant description, owner username, and current bid. Most recent bids will be shown first.
+######################Use Case Name: BidNotification
+Participating Actors: Owner and Borrower
+Goal: Show all available items that match the set of keywords.
+Trigger: User taps the "Search Keywords" button.
+Precondition: User knows the keywords he wishes to search.
+Postcondition: A list of items matching the set of keywords is displayed.
+Basic Flow:
+   1. Borrower opens the app.
+   2. Borrower is presented with the initial view.
+   3. Borrower taps on the "Search" button.
+   4. The Item search view is displayed.
+   5. Borrower enters his/her desired Keywords.
+   6. Borrower taps the "Search Keywords" button.
+   7. A list of items associated with the specified set of keywords is shown in the Item search view.
+   8. Borrower taps on an item in the list.
+   9. The Item info view is displayed.
+   10. Borrower enters a bid at the bottom of the view in the "Amount" text field.
+   11. Borrower taps the bid button.
+   12. The owner is notified of the bid via an update to the status of his/her item in the start-up view.
 
 - US 05.04.01
   As an owner, I want to view a list of my things with bids.
 
-Use the toggle to enter "lend" mode if not already selected. The list of items currently being available for lending will be available. List is sorted by most recent notification or change made to a thing. Choose a filter to show a subset of things based on current thing status. By default, things which have had recent associated notification will be displayed first. 
+Use Case Name: ViewBiddedItems
+Participating Actors: Owner
+Goal: Show all of the owner's items that have a bid.
+Trigger: Owner taps filter "Bidded" drop-down.
+Precondition: Owner wishes to view his/her items with bids.
+Postcondition: A list of the owner's items with a bid will be displayed.
+Basic Flow:
+   1. Owner opens the app.
+   2. Owner is presented with the initial view.
+   3. Owner taps on the "Filter" button.
+   4. Owner selects "Bidded" from the drop-down list.
+   5. Owner can brows his/her list of pending bid approval items in the My items view.
 
 - US 05.05.01
   As an owner, I want to view the bids on one of my things.
 
-Use the toggle to enter "lend" mode if not already selected. The list of items currently being available for lending will be available. List is sorted by most recent notification or change made to a thing. Choose a filter to show a subset of things based on current thing status. By default, things which have had recent associated notification will be displayed first. Tap on on of the things to view detailed information about its description and status and any current bids.
+Use Case Name: ListBids
+Participating Actors: Owner
+Goal: Show all of the bids for an owner's chosen item.
+Trigger: Owner taps on an item in the My items view.
+Precondition: Owner wishes to see bids for his/her chosen item.
+Postcondition: A list of bids for the owner's item is displayed.
+Basic Flow:
+   1. Owner opens the app.
+   2. Owner is presented with the initial view.
+   3. Owner taps on an item in the My items view.
+   4. The Item info view is displayed.
+   5. Owner can brows the list of bids for the item.
 
 - US 05.06.01
   As an owner, I want to accept a bid on one of my things, setting its status to borrowed. (Any other bids are declined.)
 
+#####################Use Case Name: ViewBids
+Participating Actors: Borrower
+Goal: Show all of the borrower's pending bids.
+Trigger: Borrower taps the "Other Items" button.
+Precondition: Borrower wishes to see his/her pending bids.
+Postcondition: A list of items the borrower has placed a bid on appears.
+Basic Flow:
+   1. Borrower opens the app.
+   2. Borrower is presented with the initial view.
+   3. Borrower taps on the "Other Items" button.
+   4. The Other items view is displayed.
+   5. Borrower can brows his/her list of pending bid approval items.
 Use the toggle to enter "lend" mode if not already selected. The list of items currently being available for lending will be available. List is sorted by most recent notification or change made to a thing. Choose a filter to show a subset of things based on current thing status. By default, things which have had recent associated notification will be displayed first. Tap on on of the things to view detailed information about its description and status and any current bids. Select a particular bid to confirm them as the winning bidder.
 
 - US 05.07.01
