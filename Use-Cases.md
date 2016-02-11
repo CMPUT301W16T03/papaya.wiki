@@ -3,98 +3,99 @@
 - US 01.01.01
   As an owner, I want to add a thing in my things, each denoted with a clear, suitable description.
 
-Use Case Name: AddItem
-Participating Actors: Owner
-Goal: Add an item to the list of loanable items.
-Trigger: Owner taps the "Add" button.
-Precondition: Owner has provided appropriate tags, description and photo.
-Postcondition: On success, the item is viewable from the list of "My items" for the owner and it is searchable in the Item Search tab.
+Use Case Name: AddItem  
+Participating Actors: Owner  
+Goal: Add an item to the list of loanable items.  
+Trigger: Owner taps the "Add" button.  
+Precondition: Owner has provided appropriate tags, description and photo.  
+Postcondition: On success, the item is viewable from the list of "My items" for the owner and it is searchable in the Item Search tab.  
 Basic Flow:
-1. User opens app.
-2. From the starting screen, user clicks the "Add item" toolbar.
-3. Upon display, the user is presented with three fields to fill in: name, description and photo.
-4. The user provides values for these fields and taps the "Add" button.
-5. Upon completion, the user is returned to the starting screen with a new entry in his "My items" list.
+   1. User opens app.
+   2. From the starting screen, user clicks the "Add item" toolbar.
+   3. Upon display, the user is presented with three fields to fill in: name, description and photo.
+   4. The user provides values for these fields and taps the "Add" button.
+   5. Upon completion, the user is returned to the starting screen with a new entry in his "My items" list.
+
 
 - US 01.02.01
   As an owner, I want to view a list of all my things, and their descriptions and statuses.
 
-Use Case Name: ViewingMyItems
-Participating Actors: Owner
-Goal: See a list of owners items.
-Trigger: Upon opening the app.
-Precondition: Owner has downloaded the app and has an account
-Postcondition: Owner sees a list of his items
-Basic Flow:
-1. User opens app.
-2. A list of the users items will be displayed upon opening and the user will be able to navigate up and down the list.
+Use Case Name: ViewingMyItems  
+Participating Actors: Owner  
+Goal: See a list of owners items.  
+Trigger: Upon opening the app.  
+Precondition: Owner has downloaded the app and has an account  
+Postcondition: Owner sees a list of his items  
+Basic Flow:  
+    1. User opens app.
+    2. A list of the users items will be displayed upon opening and the user will be able to navigate up and down the list.
 
 - US 01.03.01
   As an owner, I want to view one of my things, its description and status.
 
-Use Case Name: ViewItem
-Participating Actors: Owner
-Goal: Owner can see description and status of one of his/her items.
-Trigger: Owner taps on an item.
-Precondition: There is an item in the owners list.
-Postcondition: The owner can view the description and status of his/her item.
-Basic Flow:
-1. User opens app.
-2. User is presented with a list of his items upon opening the app.
-3. User taps on an item.
-4. The user is sent to an Item info view with the description and status.
+Use Case Name: ViewItem  
+Participating Actors: Owner  
+Goal: Owner can see description and status of one of his/her items.  
+Trigger: Owner taps on an item.  
+Precondition: There is an item in the owners list.  
+Postcondition: The owner can view the description and status of his/her item.  
+Basic Flow:  
+    1. User opens app.
+    2. User is presented with a list of his items upon opening the app.
+    3. User taps on an item.
+    4. The user is sent to an Item info view with the description and status.
 
 - US 01.04.01
   As an owner, I want to edit a thing in my things.
 
-Use Case Name: EditItem
-Participating Actors: Owner
-Goal: Edit an item in the list of loanable items.
-Trigger: Owner taps on the "Edit" button from the Item info view.
-Precondition: Owner has an item to edit.
-Postcondition: An item will be edited and the changes will be propagated through the system.
-Basic Flow:
-1. User opens the app.
-2. User is presented with a list of his items in the initial view.
-3. User taps on one of his items.
-4. The Item info view is presented.
-5. User taps on the "Edit" button.
-6. The Edit item view is presented.
-7. User adjusts the values and taps the save button.
-8. The Item info view is presented with the new information.
+Use Case Name: EditItem  
+Participating Actors: Owner  
+Goal: Edit an item in the list of loanable items.  
+Trigger: Owner taps on the "Edit" button from the Item info view.  
+Precondition: Owner has an item to edit.  
+Postcondition: An item will be edited and the changes will be propagated through the system.  
+Basic Flow:  
+    1. User opens the app.
+    2. User is presented with a list of his items in the initial view.
+    3. User taps on one of his items.
+    4. The Item info view is presented.
+    5. User taps on the "Edit" button.
+    6. The Edit item view is presented.
+    7. User adjusts the values and taps the save button.
+    8. The Item info view is presented with the new information.
 
 - US 01.05.01
   As an owner, I want to delete a thing in my things.
 
-Use Case Name: DeleteItem
-Participating Actors: Owner
-Goal: Remove an item from the list of loanable items.
-Trigger: Owner taps the "Delete" button from the Item info view.
-Precondition: Owner has an item to delete.
-Postcondition: An item will be removed from all lists in the system.
-Basic Flow:
-1. User opens the app.
-2. User is presented with a list of his items in the initial view.
-3. User taps on one of his items.
-4. The Item info view is presented.
-5. User taps on the "Delete" button.
-6. The My items view is presented and the deleted item is removed.
+Use Case Name: DeleteItem  
+Participating Actors: Owner  
+Goal: Remove an item from the list of loanable items.  
+Trigger: Owner taps the "Delete" button from the Item info view.  
+Precondition: Owner has an item to delete.  
+Postcondition: An item will be removed from all lists in the system.  
+Basic Flow:  
+    1. User opens the app.
+    2. User is presented with a list of his items in the initial view.
+    3. User taps on one of his items.
+    4. The Item info view is presented.
+    5. User taps on the "Delete" button.
+    6. The My items view is presented and the deleted item is removed.
 
 # Status
 
 - US 02.01.01
   As an owner or borrower, I want a thing to have a status of one of: available, bidded, or borrowed.
 
-Use Case Name: ViewStatus
-Participating Actors: Owner
-Goal: View the status of an item from the list of loanable items.
-Trigger: Owner opens the app.
-Precondition: Owner has an item.
-Postcondition: Owner will be able to see the status of his/her item.
-Basic Flow:
-1. User opens the app.
-2. User is presented with a list of his items in the initial view.
-3. The status of the items is presented in the list view.
+Use Case Name: ViewStatus  
+Participating Actors: Owner  
+Goal: View the status of an item from the list of loanable items.  
+Trigger: Owner opens the app.  
+Precondition: Owner has an item.  
+Postcondition: Owner will be able to see the status of his/her item.  
+Basic Flow:  
+    1. User opens the app.
+    2. User is presented with a list of his items in the initial view.
+    3. The status of the items is presented in the list view.
 
 # User profile
 
@@ -102,48 +103,48 @@ Basic Flow:
   As a user, I want a profile with a unique username and my contact information.
 
 #######################Use Case Name: Profile
-Participating Actors: User
-Goal: User has a unique username and can provide contact information.
-Trigger: Owner taps the "Delete" button from the Item info view.
-Precondition: Owner has an item to delete.
-Postcondition: An item will be removed from all lists in the system.
-Basic Flow:
-1. User opens the app.
-2. User is presented with a list of his items in the initial view.
-3. User taps on one of his items.
+Participating Actors: User  
+Goal: User has a unique username and can provide contact information.  
+Trigger: Owner taps the "Delete" button from the Item info view.  
+Precondition: Owner has an item to delete.  
+Postcondition: An item will be removed from all lists in the system.  
+Basic Flow:  
+    1. User opens the app.
+    2. User is presented with a list of his items in the initial view.
+    3. User taps on one of his items.
 
 On first use of the app, you will be asked to choose a unique username. This cannot be changed. Additionally, on the first use of the app, you will be asked to provide contact information. This can be changed by tapping the settings icon. You will see you current contact information in editable text fields. You may update this information and click the save button to commit the changes.
 
 - US 03.02.01
   As a user, I want to edit the contact information in my profile.
 
-Use Case Name: EditContactInfo
-Participating Actors: User
-Goal: User can edit his/her contact information.
-Trigger: Owner taps the "Edit Profile" toolbar.
-Precondition: Owner knows his contact information.
-Postcondition: Owners contact information is updated.
-Basic Flow:
-1. User opens the app.
-2. User is presented with the initial view.
-3. User taps on the "Edit Profile" toolbar button.
-4. The Edit profile view is presented.
-5. User edits his contact information and taps the "Save" button.
-6. User's contact information is updated across the system.
+Use Case Name: EditContactInfo  
+Participating Actors: User  
+Goal: User can edit his/her contact information.  
+Trigger: Owner taps the "Edit Profile" toolbar.  
+Precondition: Owner knows his contact information.  
+Postcondition: Owners contact information is updated.  
+Basic Flow:  
+    1. User opens the app.
+    2. User is presented with the initial view.
+    3. User taps on the "Edit Profile" toolbar button.
+    4. The Edit profile view is presented.
+    5. User edits his contact information and taps the "Save" button.
+    6. User's contact information is updated across the system.
 
 - US 03.03.01
   As a user, I want to, when a username is presented for a thing, retrieve and show its contact information.
 
 ######################Use Case Name: ViewUserContactInfo
-Participating Actors: User
-Goal: View a user's contact information based on an item being viewed.
-Trigger: User taps on Owner field in the Item info view
-Precondition: Owner has an item to delete.
-Postcondition: An item will be removed from all lists in the system.
-Basic Flow:
-1. User opens the app.
-2. User is presented with a list of his items in the initial view.
-3. User taps on one of his items.
+Participating Actors: User  
+Goal: View a user's contact information based on an item being viewed.  
+Trigger: User taps on Owner field in the Item info view  
+Precondition: Owner has an item to delete.  
+Postcondition: An item will be removed from all lists in the system.  
+Basic Flow:  
+    1. User opens the app.
+    2. User is presented with a list of his items in the initial view.
+    3. User taps on one of his items.
 Whenever a username is shown for an thing associated with a user (a lender renting to a renter, or renter renting from a lender) tapping on that username will provide that user's contact information. If a thing is not yet associated to a user (not yet rented or lended) then a limited subset of information will be shown (estimated distance)
 
 # Searching
