@@ -297,19 +297,23 @@ Basic Flow:
 - US 05.06.01
   As an owner, I want to accept a bid on one of my things, setting its status to borrowed. (Any other bids are declined.)
 
-#####################Use Case Name: ViewBids
-Participating Actors: Borrower
-Goal: Show all of the borrower's pending bids.
-Trigger: Borrower taps the "Other Items" button.
-Precondition: Borrower wishes to see his/her pending bids.
-Postcondition: A list of items the borrower has placed a bid on appears.
+Use Case Name: AcceptBid
+Participating Actors: Owner
+Goal: Accept a bid, set status to borrowed and decline other bids.
+Trigger: Owner taps the "Accept" button in the User info view.
+Precondition: Owner has an item with a bid.
+Postcondition: The bid is accepted, status is set to borrowed and all other bids are declined.
 Basic Flow:
-   1. Borrower opens the app.
-   2. Borrower is presented with the initial view.
-   3. Borrower taps on the "Other Items" button.
-   4. The Other items view is displayed.
-   5. Borrower can brows his/her list of pending bid approval items.
-Use the toggle to enter "lend" mode if not already selected. The list of items currently being available for lending will be available. List is sorted by most recent notification or change made to a thing. Choose a filter to show a subset of things based on current thing status. By default, things which have had recent associated notification will be displayed first. Tap on on of the things to view detailed information about its description and status and any current bids. Select a particular bid to confirm them as the winning bidder.
+   1. Owner opens the app.
+   2. Owner is presented with the initial view with a list of his items.
+   3. Owner taps on an item with the bidded status.
+   4. The Item info view is displayed.
+   5. Owner taps on a bid in the current bids list.
+   6. The User info view is displayed.
+   7. Owner taps the "Accept" button.
+   8. The Item info view is displayed again.
+   9. The items status is updated to borrowed.
+   10. All other bids are declined and the bids are removed across the system.
 
 - US 05.07.01
   As an owner, I want to decline a bid on one of my things.
