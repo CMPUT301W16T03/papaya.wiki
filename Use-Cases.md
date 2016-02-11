@@ -136,7 +136,7 @@ Basic Flow:
 - US 03.03.01
   As a user, I want to, when a username is presented for a thing, retrieve and show its contact information.
 
-Use Case Name: ViewUserContactInfo
+Use Case Name: ViewUserContactInfo  
 Participating Actors: User  
 Goal: View a user's contact information based on an item being viewed.  
 Trigger: User taps on Owner field in the Item info view.  
@@ -162,12 +162,12 @@ Basic Flow:
 - US 04.01.01
   As a borrower, I want to specify a set of keywords, and search for all things not currently borrowed whose description contains all the keywords.
 
-Use Case Name: KeywordsSearch
-Participating Actors: Borrower
-Goal: Show all available items that match the set of keywords.
-Trigger: Borrower taps the "Search Keywords" button.
-Precondition: Borrower knows the keywords he wishes to search.
-Postcondition: A list of items matching the set of keywords is displayed.
+Use Case Name: KeywordsSearch  
+Participating Actors: Borrower  
+Goal: Show all available items that match the set of keywords.  
+Trigger: Borrower taps the "Search Keywords" button.  
+Precondition: Borrower knows the keywords he wishes to search.  
+Postcondition: A list of items matching the set of keywords is displayed.  
 Basic Flow:
    1. Borrower opens the app.
    2. Borrower is presented with the initial view.
@@ -181,11 +181,11 @@ Basic Flow:
   As a borrower, I want search results to show each thing not currently borrowed with its description, owner username, and status.
 
 ##########################Use Case Name: SearchResults
-Participating Actors: Borrower
-Goal: Show all available items that match the set of keywords.
-Trigger: Borrower taps the "Search Keywords" button.
-Precondition: Borrower knows the keywords he wishes to search.
-Postcondition: A list of items matching the set of keywords is displayed.
+Participating Actors: Borrower  
+Goal: Show all available items that match the set of keywords.  
+Trigger: Borrower taps the "Search Keywords" button.  
+Precondition: Borrower knows the keywords he wishes to search.  
+Postcondition: A list of items matching the set of keywords is displayed.  
 Basic Flow:
    1. Borrower opens the app.
    2. Borrower is presented with the initial view.
@@ -202,12 +202,12 @@ Use the toggle to enter "rent" mode if not already selected. Tap the search icon
 - US 05.01.01
   As a borrower, I want to bid for an available thing, with a monetary rate (in dollars per hour).
 
-Use Case Name: Bid
-Participating Actors: Borrower
-Goal: Place a bid in a monetary rate for an available item.
-Trigger: Borrower taps the "Bid" button.
-Precondition: Borrower knows the amount he wants to bid.
-Postcondition: Borrower's bid is placed.
+Use Case Name: Bid  
+Participating Actors: Borrower  
+Goal: Place a bid in a monetary rate for an available item.  
+Trigger: Borrower taps the "Bid" button.  
+Precondition: Borrower knows the amount he wants to bid.  
+Postcondition: Borrower's bid is placed.  
 Basic Flow:
    1. Borrower opens the app.
    2. Borrower is presented with the initial view.
@@ -226,12 +226,12 @@ Basic Flow:
 - US 05.02.01
   As a borrower, I want to view a list of things I have bidded on that are pending, each thing with its description, owner username, and my bid.
 
-Use Case Name: ViewBids
-Participating Actors: Borrower
-Goal: Show all of the borrower's pending bids.
-Trigger: Borrower taps the "Other Items" button.
-Precondition: Borrower wishes to see his/her pending bids.
-Postcondition: A list of items the borrower has placed a bid on appears.
+Use Case Name: ViewBids  
+Participating Actors: Borrower  
+Goal: Show all of the borrower's pending bids.  
+Trigger: Borrower taps the "Other Items" button.  
+Precondition: Borrower wishes to see his/her pending bids.  
+Postcondition: A list of items the borrower has placed a bid on appears.  
 Basic Flow:
    1. Borrower opens the app.
    2. Borrower is presented with the initial view.
@@ -243,11 +243,11 @@ Basic Flow:
   As an owner, I want to be notified of a bid.
 
 ######################Use Case Name: BidNotification
-Participating Actors: Owner and Borrower
-Goal: Show all available items that match the set of keywords.
-Trigger: User taps the "Search Keywords" button.
-Precondition: User knows the keywords he wishes to search.
-Postcondition: A list of items matching the set of keywords is displayed.
+Participating Actors: Owner and Borrower  
+Goal: Show all available items that match the set of keywords.  
+Trigger: User taps the "Search Keywords" button.  
+Precondition: User knows the keywords he wishes to search.  
+Postcondition: A list of items matching the set of keywords is displayed.  
 Basic Flow:
    1. Borrower opens the app.
    2. Borrower is presented with the initial view.
@@ -265,12 +265,12 @@ Basic Flow:
 - US 05.04.01
   As an owner, I want to view a list of my things with bids.
 
-Use Case Name: ViewBiddedItems
-Participating Actors: Owner
-Goal: Show all of the owner's items that have a bid.
-Trigger: Owner taps filter "Bidded" drop-down.
-Precondition: Owner wishes to view his/her items with bids.
-Postcondition: A list of the owner's items with a bid will be displayed.
+Use Case Name: ViewBiddedItems  
+Participating Actors: Owner  
+Goal: Show all of the owner's items that have a bid.  
+Trigger: Owner taps filter "Bidded" drop-down.  
+Precondition: Owner wishes to view his/her items with bids.  
+Postcondition: A list of the owner's items with a bid will be displayed.  
 Basic Flow:
    1. Owner opens the app.
    2. Owner is presented with the initial view.
@@ -281,12 +281,12 @@ Basic Flow:
 - US 05.05.01
   As an owner, I want to view the bids on one of my things.
 
-Use Case Name: ListBids
-Participating Actors: Owner
-Goal: Show all of the bids for an owner's chosen item.
-Trigger: Owner taps on an item in the My items view.
-Precondition: Owner wishes to see bids for his/her chosen item.
-Postcondition: A list of bids for the owner's item is displayed.
+Use Case Name: ListBids  
+Participating Actors: Owner  
+Goal: Show all of the bids for an owner's chosen item.  
+Trigger: Owner taps on an item in the My items view.  
+Precondition: Owner wishes to see bids for his/her chosen item.  
+Postcondition: A list of bids for the owner's item is displayed.  
 Basic Flow:
    1. Owner opens the app.
    2. Owner is presented with the initial view.
@@ -297,12 +297,12 @@ Basic Flow:
 - US 05.06.01
   As an owner, I want to accept a bid on one of my things, setting its status to borrowed. (Any other bids are declined.)
 
-Use Case Name: AcceptBid
-Participating Actors: Owner
-Goal: Accept a bid, set status to borrowed and decline other bids.
-Trigger: Owner taps the "Accept" button in the User info view.
-Precondition: Owner has an item with a bid.
-Postcondition: The bid is accepted, status is set to borrowed and all other bids are declined.
+Use Case Name: AcceptBid  
+Participating Actors: Owner  
+Goal: Accept a bid, set status to borrowed and decline other bids.  
+Trigger: Owner taps the "Accept" button in the User info view.  
+Precondition: Owner has an item with a bid.  
+Postcondition: The bid is accepted, status is set to borrowed and all other bids are declined.  
 Basic Flow:
    1. Owner opens the app.
    2. Owner is presented with the initial view with a list of his items.
