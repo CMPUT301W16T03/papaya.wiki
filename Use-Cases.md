@@ -269,7 +269,7 @@ Basic Flow:
    11. Borrower taps the bid button.
    12. Owner is notified of the bid via a notification displayed in the notification drawer of the android device.
    13. Owner opens the notification drawer and selects the notification.
-   14. Owner is presented with the item for which the accepted bid was placed.
+   14. Owner is presented with the item for which the bid was placed.
 
 #### US 05.04.01
 ###  As an owner, I want to view a list of my things with bids.
