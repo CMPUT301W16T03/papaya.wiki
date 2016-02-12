@@ -249,12 +249,12 @@ Basic Flow:
 #### US 05.03.01
 ###  As an owner, I want to be notified of a bid.
 
-Use Case Name: BidNotification
+Use Case Name: BidNotification  
 Participating Actors: Owner and Borrower  
 Goal: Notify the owner of an available item when a bid has been placed for the item.  
 Trigger: A borrower places a bid on an item which is owned by the owner.  
 Precondition: The owner has indicated that the item in question is available.  
-Postcondition: The item for which the bid was places is displayed.  
+Postcondition: The item for which the bid was placed is displayed.  
 Basic Flow:
    1. Borrower opens the app.
    2. Borrower is presented with the initial view.
