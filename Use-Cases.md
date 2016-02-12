@@ -15,6 +15,7 @@ Basic Flow:
    3. Upon display, the Owner is presented with three fields to fill in: name, description and photo.
    4. Owner provides values for these fields and taps the "Add" button.
    5. Upon completion, the owner is returned to the starting screen with a new entry in his/her "My items" list.
+   6. The new item is added to the system.
 
 
 #### US 01.02.01
@@ -24,7 +25,7 @@ Use Case Name: ViewingMyItems
 Participating Actors: Owner  
 Goal: See a list of owners items.  
 Trigger: Upon opening the app.  
-Precondition: Owner has downloaded the app and has an account  
+Precondition: Owner has downloaded the app and has an account. 
 Postcondition: Owner sees a list of his items  
 Basic Flow:  
    1. Owner opens app.
@@ -80,6 +81,7 @@ Basic Flow:
    4. The Item info view is presented.
    5. Owner taps on the "Delete" button.
    6. The My items view is presented and the deleted item is removed.
+Exception: The item is currently borrowed -> Deny delete action.  
 
 # Status
 
@@ -117,6 +119,8 @@ Basic Flow:
    6. User enters his/her contact information into the text box.
    7. User taps the "Save" button.
    8. User's information is updated across the system.
+Exception: Username is not unique -> Prompt user for a different username.  
+Exception: Contact information missing -> Notify user that he/she must enter contact information.  
 
 #### US 03.02.01
 ###  As a user, I want to edit the contact information in my profile.
@@ -135,6 +139,7 @@ Basic Flow:
    5. User edits his contact information.
    6. User taps the "Save" button.
    7. User's contact information is updated across the system.
+Exception: User deletes all contact information and taps "Save" -> Notify user that he/she must enter contact information. 
 
 #### US 03.03.01
 ###  As a user, I want to, when a username is presented for a thing, retrieve and show its contact information.
@@ -223,6 +228,7 @@ Basic Flow:
    11. Borrower taps the bid button.
    12. The Other items view is displayed showing the My bids tab with the new bid.
    13. The owner is notified of the new bid.
+Exception: Borrower enters negative value -> Deny bid.
 
 #### US 05.02.01
 ###  As a borrower, I want to view a list of things I have bidded on that are pending, each thing with its description, owner username, and my bid.
