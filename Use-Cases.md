@@ -102,18 +102,21 @@ Basic Flow:
 #### US 03.01.01
 ###  As a user, I want a profile with a unique username and my contact information.
 
-####################### Use Case Name: Profile
+Use Case Name: Profile
 Participating Actors: User  
 Goal: User has a unique username and can provide contact information.  
-Trigger: Owner taps the "Delete" button from the Item info view.  
-Precondition: Owner has an item to delete.  
-Postcondition: An item will be removed from all lists in the system.  
+Trigger: Upon initial opening or "Edit Profile" toolbar tap.  
+Precondition: User has the app downloaded.  
+Postcondition: User has a unique username and has contact information.  
 Basic Flow:  
-   1. User opens the app.
-   2. User is presented with a list of his items in the initial view.
-   3. User taps on one of his items.
-
-On first use of the app, you will be asked to choose a unique username. This cannot be changed. Additionally, on the first use of the app, you will be asked to provide contact information. This can be changed by tapping the settings icon. You will see you current contact information in editable text fields. You may update this information and click the save button to commit the changes.
+   1. User opens the app for the first time.
+   2. User is presented a prompt to provide a username.
+   3. User enters a username and taps "Submit".
+   4. User taps the "Edit Profile" toolbar button.
+   5. The Edit profile view is displayed.
+   6. User enters his/her contact information into the text box.
+   7. User taps the "Save" button.
+   8. User's information is updated across the system.
 
 #### US 03.02.01
 ###  As a user, I want to edit the contact information in my profile.
@@ -180,12 +183,12 @@ Basic Flow:
 - US 04.02.01
   As a borrower, I want search results to show each thing not currently borrowed with its description, owner username, and status.
 
-##########################Use Case Name: SearchResults
+Use Case Name: SearchResults
 Participating Actors: Borrower  
 Goal: Show all available items that match the set of keywords.  
 Trigger: Borrower taps the "Search Keywords" button.  
 Precondition: Borrower knows the keywords he wishes to search.  
-Postcondition: A list of items matching the set of keywords is displayed.  
+Postcondition: A list of available items matching the set of keywords is displayed.  
 Basic Flow:
    1. Borrower opens the app.
    2. Borrower is presented with the initial view.
@@ -193,9 +196,7 @@ Basic Flow:
    4. The Item search view is displayed.
    5. Borrower enters his/her desired Keywords.
    6. Borrower taps the "Search Keywords" button.
-   7. A list of items associated with the specified set of keywords is shown in the Item search view.
-
-Use the toggle to enter "rent" mode if not already selected. Tap the search icon. Enter in keywords, and submit the search. Results will be a list of things available to be rented, prioritized by exact keyword-tag matches, followed by matches within the description. ((( todo: by positive historical reviews, and update recentness ))) 
+   7. A list of items associated with the specified set of keywords that are nor currently being borrowed is shown in the Item search view.
 
 # Bidding
 
