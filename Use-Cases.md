@@ -249,12 +249,12 @@ Basic Flow:
 #### US 05.03.01
 ###  As an owner, I want to be notified of a bid.
 
-######################Use Case Name: BidNotification
+Use Case Name: BidNotification
 Participating Actors: Owner and Borrower  
 Goal: Show all available items that match the set of keywords.  
-Trigger: User taps the "Search Keywords" button.  
-Precondition: User knows the keywords he wishes to search.  
-Postcondition: A list of items matching the set of keywords is displayed.  
+Trigger: Owner rejects a bid which has been placed by the borrower.  
+Precondition: The borrower has placed a bid on the item in question.  
+Postcondition: The item for which the bid was rejected is displayed.  
 Basic Flow:
    1. Borrower opens the app.
    2. Borrower is presented with the initial view.
@@ -267,7 +267,7 @@ Basic Flow:
    9. The Item info view is displayed.
    10. Borrower enters a bid at the bottom of the view in the "Amount" text field.
    11. Borrower taps the bid button.
-   12. The owner is notified of the bid via an update to the status of his/her item in the start-up view.
+   12. The owner is notified of the bid via a notification displayed in the notification drawer of the android device.
 
 #### US 05.04.01
 ###  As an owner, I want to view a list of my things with bids.
@@ -342,6 +342,53 @@ Basic Flow:
    9. The item's bid list no longer contains the declined bid.
    10. The bid is removed across the system.
    11. If the only bid listed was the one that was declined, the item's status is returned to available.
+
+#### US 05.08.01
+###  As an borrower, I want to be notified of a rejected bid which I have placed.
+
+Use Case Name: BidRejectionNotification  
+Participating Actors: Owner and Borrower  
+Goal: Show all available items that match the set of keywords.  
+Trigger: Owner rejects a bid which has been placed by the borrower.  
+Precondition: The borrower has placed a bid on the item in question.  
+Postcondition: The item for which the bid was rejected is displayed.  
+Basic Flow:
+   1. Owner opens the app.
+   2. Owner is presented with the initial view with a list of his items.
+   3. Owner taps on an item with the bidded status.
+   4. The Item info view is displayed.
+   5. Owner taps on a bid in the current bids list.
+   6. The User info view is displayed.
+   7. Owner taps the "Accept" button.
+   8. The Item info view is displayed again.
+   9. The item's status is updated to borrowed.
+   12. The borrower is notified of the bid via a notification displayed in the notification drawer of the android device.
+   13. Borrower opens the notification drawer and selects the notification.
+   14. Borrower is presented with the item for which the rejected bid was placed.
+
+#### US 05.09.01
+###  As an borrower, I want to be notified of an accepted bid which I have placed.
+
+Use Case Name: BidAcceptionNotification  
+Participating Actors: Owner and Borrower  
+Goal: Show all available items that match the set of keywords.  
+Trigger: Owner rejects a bid which has been placed by the borrower.  
+Precondition: The borrower has placed a bid on the item in question.  
+Postcondition: The item for which the bid was accepted is displayed.  
+Basic Flow:
+   1. Owner opens the app.
+   2. Owner is presented with the initial view with a list of his items.
+   3. Owner taps on an item with the bidded status.
+   4. The Item info view is displayed.
+   5. Owner taps on a bid in the current bids list.
+   6. The User info view is displayed.
+   7. Owner taps the "Accept" button.
+   8. The Item info view is displayed again.
+   9. The item's status is updated to borrowed.
+   10. All other bids are declined and the bids are removed across the system.
+   12. The borrower is notified of the bid via a notification displayed in the notification drawer of the android device.
+   13. Borrower opens the notification drawer and selects the notification.
+   14. Borrower is presented with the item for which the accepted bid was placed.
 
 # Borrowing
 
