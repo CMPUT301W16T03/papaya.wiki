@@ -267,7 +267,9 @@ Basic Flow:
    9. The Item info view is displayed.
    10. Borrower enters a bid at the bottom of the view in the "Amount" text field.
    11. Borrower taps the bid button.
-   12. The owner is notified of the bid via a notification displayed in the notification drawer of the android device.
+   12. Owner is notified of the bid via a notification displayed in the notification drawer of the android device.
+   13. Owner opens the notification drawer and selects the notification.
+   14. Owner is presented with the item for which the accepted bid was placed.
 
 #### US 05.04.01
 ###  As an owner, I want to view a list of my things with bids.
@@ -363,7 +365,7 @@ Basic Flow:
    8. The Item info view is displayed again.
    9. The item's status is updated to borrowed.
    10. All other bids are declined and the bids are removed across the system.
-   12. The borrower is notified of the bid via a notification displayed in the notification drawer of the android device.
+   12. Borrower is notified of the bid via a notification displayed in the notification drawer of the android device.
    13. Borrower opens the notification drawer and selects the notification.
    14. Borrower is presented with the item for which the accepted bid was placed.
 
@@ -386,7 +388,7 @@ Basic Flow:
    7. Owner taps the "Accept" button.
    8. The Item info view is displayed again.
    9. The item's status is updated to borrowed.
-   12. The borrower is notified of the bid via a notification displayed in the notification drawer of the android device.
+   12. Borrower is notified of the bid via a notification displayed in the notification drawer of the android device.
    13. Borrower opens the notification drawer and selects the notification.
    14. Borrower is presented with the item for which the rejected bid was placed.
 
