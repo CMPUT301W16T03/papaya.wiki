@@ -312,18 +312,17 @@ Basic Flow:
    6. The User info view is displayed.
    7. Owner taps the "Accept" button.
    8. The Item info view is displayed again.
-   9. The items status is updated to borrowed.
+   9. The item's status is updated to borrowed.
    10. All other bids are declined and the bids are removed across the system.
 
 #### US 05.07.01
 ###  As an owner, I want to decline a bid on one of my things.
-########################
-Use Case Name: Decline Bid  
+Use Case Name: DeclineBid  
 Participating Actors: Owner  
-Goal: Accept a bid, set status to borrowed and decline other bids.  
-Trigger: Owner taps the "Accept" button in the User info view.  
+Goal: Decline a bid and remove the bid from the database.  
+Trigger: Owner taps the "Decline" button in the User info view.  
 Precondition: Owner has an item with a bid.  
-Postcondition: The bid is accepted, status is set to borrowed and all other bids are declined.  
+Postcondition: The bid is declined and the bid is removed from the system.  
 Basic Flow:
    1. Owner opens the app.
    2. Owner is presented with the initial view with a list of his items.
@@ -331,35 +330,85 @@ Basic Flow:
    4. The Item info view is displayed.
    5. Owner taps on a bid in the current bids list.
    6. The User info view is displayed.
-   7. Owner taps the "Accept" button.
+   7. Owner taps the "Decline" button.
    8. The Item info view is displayed again.
-   9. The items status is updated to borrowed.
-   10. All other bids are declined and the bids are removed across the system.
-Use the toggle to enter "lend" mode if not already selected. The list of items currently being available for lending will be available. List is sorted by most recent notification or change made to a thing. Choose a filter to show a subset of things based on current thing status. By default, things which have had recent associated notification will be displayed first. Tap on on of the things to view detailed information about its description and status and any current bids. Select a particular bid and swipe left on the list entry to remove them from the bidding pool. This bidder will be notified that they have been declined.
+   9. The item's bid list no longer contains the declined bid.
+   10. The bid is removed across the system.
+   11. If the only bid listed was the one that was declined, the item's status is returned to available.
 
 # Borrowing
 
 #### US 06.01.01
 ###  As a borrower, I want to view a list of things I am borrowing, each thing with its description and owner username.
 
-Use the toggle to enter "rent" mode if not already selected. You will be shown a list of current bids with the relevant description, owner username, and current bid. Most recent bids will be shown first. Below the current bids, you will see the list of currently rented things, each with a description and owner.
+Use Case Name: ViewBorrowings  
+Participating Actors: Borrower  
+Goal: Show all of the borrower's borrowed items.  
+Trigger: Borrower taps the "Other Items" button.  
+Precondition: Borrower wishes to see his/her pending bids.  
+Postcondition: A list of items the borrower has placed a bid on appears.  
+Basic Flow:
+   1. Borrower opens the app.
+   2. Borrower is presented with the initial view.
+   3. Borrower taps on the "Other Items" button.
+   4. The Other items view is displayed.
+   5. Borrower taps the "Borrowing" toolbar button.
+   6. The Other items view is displayed in the Borrowing setting.
+   7. Borrower can brows his/her list of borrowed items.
 
 #### US 06.02.01
 ###  As an owner, I want to view a list of my things being borrowed, each thing with its description and borrower username.
 
-Use the toggle to enter "lend" mode if not already selected. The list of items currently being available for lending will be available. List is sorted by most recent notification or change made to a thing. Choose a filter to show a subset of things based on current thing status. By default, things which have had recent associated notification will be displayed first. Things currently being rented will be in this list, with each having a description and present borrower username.
-
+Use Case Name: ViewBorrowed  
+Participating Actors: Owner  
+Goal: Show all of the Owner's borrowed items.  
+Trigger: Owner taps filter "Borrowed" drop-down.  
+Precondition: Owner wishes to view his/her items currently being borrowed.  
+Postcondition: A list of the owner's items with a bid will be displayed.  
+Basic Flow:
+   1. Owner opens the app.
+   2. Owner is presented with the initial view.
+   3. Owner taps on the "Filter" button.
+   4. Owner selects "Borrowed" from the drop-down list.
+   5. Owner can brows his/her list of borrowed items in the My items view.
 
 # Returning
 
 #### US 07.01.01
 ###  As an owner, I want to set a borrowed thing to be available when it is returned.
 
-Use the toggle to enter "lend" mode if not already selected. The list of items currently being available for lending will be available. List is sorted by most recent notification or change made to a thing. Choose a filter to show a subset of things based on current thing status. By default, things which have had recent associated notification will be displayed first. Things currently being rented will be in this list, with each having a description and present borrower username. Select a currently rented thing and in the details choose the icon for "got back from renter." Choose if you want to make this thing available for lending again.
+Use Case Name: SetAvailable  
+Participating Actors: Owner  
+Goal: Return status of Owner's item to available.  
+Trigger: Owner taps status "Available" drop-down.  
+Precondition: Owner has had his item returned and wishes for it to be borrowed again.  
+Postcondition: Owner's item receives a status of available.  
+Basic Flow:
+   1. Owner opens the app.
+   2. Owner is presented with the initial view.
+   3. Owner taps on an item with the borrowed status.
+   4. The Item info view is displayed.
+   5. Owner taps on the status of the item.
+   6. A drop-down list appears.
+   7. Owner selects available from the list.
+   8. The items status is updated to available.
+   9. Previous borrower has this item removed from his list of borrowed items.
 
 # Offline behaviour
 
 #### US 08.01.01
 ###  As an owner, I want to define new things while offline, and push the additions once I get connectivity.
 
-Use the toggle to enter "lend" mode if not already selected. Click the "add" button. Enter the appropriate tags, eg: "ice" for an ice machine, or "popcorn" for a popcorn maker. Provide a brief description of the item. Upload a photo. Submit. When connectivity is restored and the app is open, this submission will be sent to the server for renters to view.
+Use Case Name: AddOffline  
+Participating Actors: Owner  
+Goal: Add an item to the list of loanable items.  
+Trigger: Owner taps the "Add" button.  
+Precondition: Owner has provided appropriate tags, description and photo.  
+Postcondition: On success, the item is viewable from the list of "My items" for the owner and it is searchable in the Item Search tab once the phone gains internet connectivity.  
+Basic Flow:
+   1. Owner opens app.
+   2. From the starting screen, user clicks the "Add item" toolbar.
+   3. Upon display, the Owner is presented with three fields to fill in: name, description and photo.
+   4. Owner provides values for these fields and taps the "Add" button.
+   5. Upon completion, the owner is returned to the starting screen with a new entry in his/her "My items" list.
+   6. When internet connectivity returns, the item is added to the online system. 
