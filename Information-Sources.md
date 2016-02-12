@@ -5,5 +5,5 @@ Related products:
    4. Zilok.com.  Peer to peer rentals of anything
    5. Rent-instead app.  Peer to peer rentals of anything.
 
-Useful site about competitors and how they deal with their rentals and implementations:
+Useful site about competitors and how they deal with issues related to peer to peer rentals:
 http://www.fastcompany.com/1662305/brother-can-you-spare-blender-scoop-peer-peer-equipment-rentals
