@@ -1,3 +1,6 @@
+Glossary References:
+   1. Dictionary.com (http://dictionary.reference.com/)
+
 Related products:
    1. Let Go app (http://ca.letgo.com/en).  Users buy and sell their old items.
    2. MaxLoc webpage (http://www.maxloc.ca/en/).  Peer to peer rentals of anything.
