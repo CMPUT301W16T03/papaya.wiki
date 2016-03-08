@@ -185,8 +185,8 @@ Basic Flow:
    6. Borrower taps the "Search Keywords" button.
    7. A list of items associated with the specified set of keywords is shown in the Item search view.
 
-- US 04.02.01
-  As a borrower, I want search results to show each thing not currently borrowed with its description, owner username, and status.
+#### US 04.02.01
+###  As a borrower, I want search results to show each thing not currently borrowed with its description, owner username, and status.
 
 Use Case Name: SearchResults
 Participating Actors: Borrower  
