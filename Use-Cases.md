@@ -542,7 +542,7 @@ Basic flow:
 
 
 #### US 10.01.01
-### As an owner, I want to specify a geolocation on a map of where to receive a thing
+### As an owner, I want to specify a geo-location on a map of where to receive a thing
 
 Use Case Name: SetLocation
 Participating Actors: Owner
@@ -560,7 +560,7 @@ Basic flow:
    7. Location is saved to the thing
 
 #### US 10.02.01
-### As a borrower, i want to view the geo location of where te receive a thing i will be borrowing
+### As a borrower, I want to view the geo-location of where the receive a thing I will be borrowing
 
 Use Case Name: GetLocation
 Participating Actors: Borrower
@@ -569,7 +569,7 @@ Trigger: Borrower selects the GetLocation button
 Precondition: the item has a location saved to it
 Basic flow:
 1) Borrower opens the app
-2) Borrower finds the disired item
-3) Borower selects item
-4) Borower tops the GetLocation button
+2) Borrower finds the desired item
+3) Borrower selects item
+4) Borrower tops the GetLocation button
 5) App displays the location of that item 
