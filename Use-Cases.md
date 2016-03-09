@@ -477,15 +477,99 @@ Basic Flow:
 
 Use Case Name: AddPicture
 Participating Actors: Owner
-Goal: Add a picture to the item info of a specific item.
+Goal: Add a picture to the item info of a specific thing.
 Trigger: Owner taps the add picture button.
 Precondition: Owner has the photo saved somewhere on their device
 Postcondition: On success, the picture is viewable when the item is selected by anyone.
 Basic flow:
    1. Owner opens app
-   2. Owner chooses to display their items
-   3. Owner selects their item that they want to add a picture to
+   2. Owner chooses to display their things
+   3. Owner selects their thing that they want to add a picture to
    4. Owner taps the add picture button
    5. Owner selects the picture from their files
-   6. Upon completion the owner is returned to the item screen with the new picture displayed
-   7. The picture is saved to the item
+   6. Upon completion the owner is returned to the screen of the thing with the new picture displayed
+   7. The picture is saved to the thing
+
+
+#### US 09.02.01
+### As an owner, I want to delete any attached photograph of a thing of mine
+
+Use Case Name: DeletePicture
+Participating Actors: Owner
+Goal: Delete a picture of their thing
+Trigger: Owner taps picture and selects delete
+Precondition: The thing has a picture saved to it
+Postcondition: The Thing no longer has the picture saved to it
+Basic flow:
+   1. Owner opens app
+   2. Owner chooses to display their things
+   3. Owner selects their thing with the picture that they want to delete
+   4. Owner taps the picture and selects the delete option
+   5. Upon completion the owner is returned to the thing screen with the picture no longer displaying
+   6. The picture is deleted from the thing
+
+
+#### US 09.03.01
+### As an owner or borrower, I want to view any attached photograph for a thing
+
+Use Case Name: ViewPicture
+Participating Actors: User (Owner or Borrower)
+Goal: To view a picture of an thing
+Trigger: Click on the picture in the thing screen
+precondition: The thing has a picture saved to it 
+Basic flow: 
+   1. User opens app
+   2. User finds and selects an thing
+   3. User taps on the picture
+   4. App enlarges picture for viewing 
+
+# Location
+
+#### US 09.03.01
+### As a sys admin, I want each photograph to be under 65536 bytes in size
+
+Use Case Name: PictureSize
+Participating Actors: App
+Goal: restrict the size of pictures that can be saved
+Trigger: Owner tries to add a picture to their thing
+Precondition: Owner has a picture saved on their device
+Postcondition: Picture is added to their thing
+Basic flow: 
+   1. Owner tries to add thing
+   2. App checks if the size of the picture is under 65536 bytes
+   3. App saves the picture to the thing
+
+
+
+#### US 09.04.01
+### As an owner, I want to specify a geolocation on a map of where to receive a thing
+
+Use Case Name: SetLocation
+Participating Actors: Owner
+Goal: Save a location to the thing for where the item will be picked up
+Trigger: Owner selects SetLocation button.
+Precondition: Owner has one of their things selected
+Postcondition: Location is saved to the thing
+Basic flow: 
+   1. Owner opens app
+   2. Owner chooses to display their thing
+   3. Owner selects their thing that will have the location added to it
+   4. Owner taps SetLocation button
+   5. Owner selects location
+   6. App returns to the thing screen
+   7. Location is saved to the thing
+
+6) 
+as a borrower, i want to view the geo location of where te receive a thing i will be borrowing
+
+Use Case Name: GetLocation
+Participating Actors: Borrower
+Goal: Get the location of an item that the borrower wants
+Trigger: Borrower selects the GetLocation button
+Precondition: the item has a location saved to it
+Basic flow:
+1) Borrower opens the app
+2) Borrower finds the disired item
+3) Borower selects item
+4) Borower tops the GetLocation button
+5) App displays the location of that item 
