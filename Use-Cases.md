@@ -28,7 +28,7 @@ Trigger: Upon opening the app.
 Precondition: Owner has downloaded the app and has an account. 
 Postcondition: Owner sees a list of his items  
 Basic Flow:  
-   1. Owner opens app.
+   1. Owner opens app. 
    2. A list of the owner's items will be displayed upon opening and the user will be able to navigate up and down the list.
 
 #### US 01.03.01
@@ -523,9 +523,8 @@ Basic flow:
    3. User taps on the picture
    4. App enlarges picture for viewing 
 
-# Location
 
-#### US 09.03.01
+#### US 09.04.01
 ### As a sys admin, I want each photograph to be under 65536 bytes in size
 
 Use Case Name: PictureSize
@@ -539,9 +538,10 @@ Basic flow:
    2. App checks if the size of the picture is under 65536 bytes
    3. App saves the picture to the thing
 
+# Location
 
 
-#### US 09.04.01
+#### US 10.01.01
 ### As an owner, I want to specify a geolocation on a map of where to receive a thing
 
 Use Case Name: SetLocation
@@ -559,8 +559,8 @@ Basic flow:
    6. App returns to the thing screen
    7. Location is saved to the thing
 
-6) 
-as a borrower, i want to view the geo location of where te receive a thing i will be borrowing
+#### US 10.02.01
+### As a borrower, i want to view the geo location of where te receive a thing i will be borrowing
 
 Use Case Name: GetLocation
 Participating Actors: Borrower
