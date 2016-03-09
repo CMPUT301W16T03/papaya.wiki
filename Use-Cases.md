@@ -468,3 +468,24 @@ Basic Flow:
    4. Owner provides values for these fields and taps the "Add" button.
    5. Upon completion, the owner is returned to the starting screen with a new entry in his/her "My items" list.
    6. When internet connectivity returns, the item is added to the online system. 
+
+
+#Photographs
+
+#### US 09.01.01
+### As an owner, I want to optionally attach a photograph to a thing of mine
+
+Use Case Name: AddPicture
+Participating Actors: Owner
+Goal: Add a picture to the item info of a specific item.
+Trigger: Owner taps the add picture button.
+Precondition: Owner has the photo saved somewhere on their device
+Postcondition: On success, the picture is viewable when the item is selected by anyone.
+Basic flow:
+   1. Owner opens app
+   2. Owner chooses to display their items
+   3. Owner selects their item that they want to add a picture to
+   4. Owner taps the add picture button
+   5. Owner selects the picture from their files
+   6. Upon completion the owner is returned to the item screen with the new picture displayed
+   7. The picture is saved to the item
