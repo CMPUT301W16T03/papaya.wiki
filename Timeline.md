@@ -1,1 +1,1 @@
-[Release Planning](http://imgur.com/1I8pDF9)
+![](https://github.com/CMPUT301W16T03/papaya/blob/master/docs/Timeline.png)
