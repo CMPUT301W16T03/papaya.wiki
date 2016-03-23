@@ -571,5 +571,5 @@ Basic flow:
 1) Borrower opens the app  
 2) Borrower finds the desired item  
 3) Borrower selects item   
-4) Borrower tops the GetLocation button 
-5) App displays the location of that item 
+4) Borrower tops the GetLocation button  
+5) App displays the location of that item
