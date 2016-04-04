@@ -569,6 +569,8 @@ Basic flow:
 4) Borrower tops the GetLocation button  
 5) App displays the location of that item
 
+# Wow
+
 #### US 11.01
 ###  As an owner, I want subscribe an item to have it to show higher in search and be bolded.
 Use Case Name: SubscribeItem  
