@@ -568,3 +568,22 @@ Basic flow:
 3) Borrower selects item   
 4) Borrower tops the GetLocation button  
 5) App displays the location of that item
+
+#### US 11.01
+###  As an owner, I want subscribe an item to have it to show higher in search and be bolded.
+Use Case Name: SubscribeItem  
+Participating Actors: Owner  
+Goal: Subscribe an item.  
+Trigger: Owner taps the "Subscribe" button in the Edit Item view.  
+Precondition: Owner has an item.  
+Postcondition: The item is subscribed.  
+Basic Flow:
+   1. Owner opens the app.
+   2. Owner is presented with the initial view with a list of his items.
+   3. Owner taps on an item.
+   4. The Item info view is displayed.
+   5. Owner taps on the Edit Item button.
+   6. The Edit Item view is displayed.
+   7. Owner enters a subscription amount in the provided text box.
+   8. Owner taps the "Subscribe" button.
+   9. The item is "subscribed" and it now appears higher in other users' searches and the item text is bolded.
