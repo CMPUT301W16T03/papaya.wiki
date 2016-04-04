@@ -1,1 +1,1 @@
-![](https://github.com/CMPUT301W16T03/papaya/blob/master/docs/Timeline.png)
+![](https://github.com/CMPUT301W16T03/papaya/blob/master/docs/Timeline.xlsx)
